@@ -1,0 +1,15 @@
+# macOS 杂物
+.DS_Store
+__MACOSX/
+.AppleDouble
+
+# 本地构建产物（由 build*.sh 生成）
+build/
+TongXiang.app/
+release/
+*.dmg
+*.zip
+
+# 编辑器
+*.swp
+*~

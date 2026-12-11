@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>同响</string>
+    <key>CFBundleDisplayName</key>
+    <string>同响</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.tongxiang.dualcast</string>
+    <key>CFBundleExecutable</key>
+    <string>TongXiang</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>2.1</string>
+    <key>CFBundleVersion</key>
+    <string>3</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.2</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>zh_CN</string>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>同响需要旁路捕获系统音频，才能在声音通过隔空播放送往 HomePod 的同时，把同一路声音补送到 MacBook 扬声器。仅读取系统播放的声音，不访问麦克风，不录音、不存盘、不联网。首次启用授权一次即可。</string>
+</dict>
+</plist>
